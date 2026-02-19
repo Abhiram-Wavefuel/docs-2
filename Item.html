@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+
+<head>
+	<meta charset="utf-8" />
+	<title>Item - Documentation</title>
+	<meta name="description" content="" />
+	<meta name="author" content="ticlekiwi" />
+
+	<meta http-equiv="cleartype" content="on" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+	<link rel="stylesheet" href="css/hightlightjs-dark.css" />
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.8.0/highlight.min.js"></script>
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link
+		href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;1,300&family=Source+Code+Pro:wght@300&display=swap"
+		rel="stylesheet" />
+	<link rel="stylesheet" href="css/style.css" media="all" />
+	<script>
+		hljs.initHighlightingOnLoad();
+	</script>
+</head>
+
+<body class="one-content-column-version">
+	<div class="left-menu">
+		<div class="content-logo">
+			<div class="logo">
+				<img alt="platform by Emily van den Heever from the Noun Project"
+					title="platform by Emily van den Heever from the Noun Project" src="images/logo.png" height="32" />
+				<span>Item Document</span>
+			</div>
+			<button class="burger-menu-icon" id="button-menu-mobile">
+				<svg width="34" height="34" viewBox="0 0 100 100">
+					<path class="line line1"
+						d="M 20,29.000046 H 80.000231 C 80.000231,29.000046 94.498839,28.817352 94.532987,66.711331 94.543142,77.980673 90.966081,81.670246 85.259173,81.668997 79.552261,81.667751 75.000211,74.999942 75.000211,74.999942 L 25.000021,25.000058">
+					</path>
+					<path class="line line2" d="M 20,50 H 80"></path>
+					<path class="line line3"
+						d="M 20,70.999954 H 80.000231 C 80.000231,70.999954 94.498839,71.182648 94.532987,33.288669 94.543142,22.019327 90.966081,18.329754 85.259173,18.331003 79.552261,18.332249 75.000211,25.000058 75.000211,25.000058 L 25.000021,74.999942">
+					</path>
+				</svg>
+			</button>
+		</div>
+		<div class="content-infos"><a class="info" href="index.html" style="font-weight: bold; color: #034c8f">&larr;
+				Home</a></div>
+		<div class="mobile-menu-closer"></div>
+		<div class="content-menu">
+			<div class="content-infos">
+					<div class="info"><b>Version:</b> 1.0.1</div>
+					<div class="info"><b>Last Updated:</b> 9th Jan, 2026</div>
+			</div>
+
+			<nav>
+				<ul>
+					<li class="scroll-to-link active">
+						<a style="font-weight: bold">I. Navigation</a>
+					</li>
+					<li>
+						<a href="./Parameter.html">1. Parameter</a>
+					</li>
+					<li>
+						<a href="./ItemType.html">2. Item Type</a>
+					</li>
+					<li>
+						<a href="./CommunicationPolicy.html">3. Communication Policy</a>
+					</li>
+					<li>
+						<a href="./Device.html">4. Device</a>
+					</li>
+				</ul>
+			</nav>
+
+			<ul>
+				<li class="scroll-to-link active" data-target="get-started">
+					<a style="font-weight: bold">II. API</a>
+				</li>
+				<li class="scroll-to-link" data-target="create-Item">
+					<a>1. Create Item</a>
+				</li>
+				<li class="scroll-to-link" data-target="create-many-Items">
+					<a>2. Create Many Items</a>
+				</li>
+				<li class="scroll-to-link" data-target="read-Item">
+					<a>3. Read Item</a>
+				</li>
+				<li class="scroll-to-link" data-target="read-many-Items">
+					<a>4. Read Many Items</a>
+				</li>
+				<li class="scroll-to-link" data-target="update-Item">
+					<a>5. Update Item</a>
+				</li>
+				<li class="scroll-to-link" data-target="update-many-Items">
+					<a>6. Update Many Items</a>
+				</li>
+				<li class="scroll-to-link" data-target="delete-Item">
+					<a>7. Delete Item</a>
+				</li>
+				<li class="scroll-to-link" data-target="delete-many-Items">
+					<a>8. Delete Many Items</a>
+				</li>
+				<li class="scroll-to-link" data-target="list-Items">
+					<a>9. List Items</a>
+				</li>
+				<li class="scroll-to-link" data-target="upload-documents-Item">
+					<a>10. Upload Documents</a>
+				</li>
+				<li class="scroll-to-link" data-target="delete-document-Item">
+					<a>11. Delete Document</a>
+				</li>
+				<li class="scroll-to-link" data-target="errors">
+					<a style="font-weight: bold">III. Errors</a>
+				</li>
+			</ul>
+		</div>
+	</div>
+
+	<div class="content-page">
+		<div class="content">
+			<div class="overflow-hidden content-section" id="get-started">
+				<h1>ITEM</h1>
+				<p>
+					<strong>Items</strong> are models of devices within the IoT middleware. They serve as blueprints,
+					defining the expected
+					properties and functionalities of a device like its communication policy, item type, number of
+					components it contains, each
+					component structure, etc. These can be lightbulbs, sensors, smart appliances, and other gadgets that
+					directly interact with
+					the environment and generate/consume data. Example: A device can be a motion sensor, a smart plug, a
+					connected thermostat, or
+					an air purifier.
+				</p>
+				<p>
+					This documents helps you to understand and implement Item. These APIs are specialized tools that
+					help you to perform certain
+					operations on Item.
+				</p>
+				<p>
+					With the Help of these APIs you can create, read, update, and delete Item. The below is the API
+					documentation which contains
+					API url paths, message structure and the description on what the API does. If there is any issue,
+					you can refer to the
+					<strong class="scroll-to-link" data-target="errors">Errors</strong> section to get good insights on
+					the error.
+				</p>
+			</div>
+			<hr />
+			<div class="overflow-hidden content-section" id="create-Item">
+				<h2>1. Create Item</h2>
+				<p>
+					This API is used to create a Item. It takes the below mentioned API parameters as input and returns
+					the newly created Item and
+					its aws thing type in response.<br />
+					<strong>:clusterId</strong> should be replaced with the Id of the Organization.<br /><br />
+					<code
+						class="higlighted break-word">POST /api/cluster/:clusterId/item/create/one → {ItemAndItemThingGroupResult} </code>
+				</p>
+				<br />
+
+				<table>
+					<thead>
+						<tr>
+							<th>Name</th>
+							<th>Type</th>
+							<th>Attribute</th>
+							<th>Description</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>name</td>
+							<td>string</td>
+							<td></td>
+							<td>The name of the item. Must be a non-empty string.</td>
+						</tr>
+						<tr>
+							<td>vendorId</td>
+							<td>string</td>
+							<td></td>
+							<td>The vendor ID associated with the item. Must be a non-empty string.</td>
+						</tr>
+						<tr>
+							<td>itemTypeId</td>
+							<td>string</td>
+							<td></td>
+							<td>The item type ID associated with the item. Must be a non-empty string.</td>
+						</tr>
+						<tr>
+							<td>communicationPolicyId</td>
+							<td>string</td>
+							<td></td>
+							<td>The communication policy ID. Must be a non-empty string.</td>
+						</tr>
+						<tr>
+							<td>description</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The description of the item.</td>
+						</tr>
+						<tr>
+							<td>itemCode</td>
+							<td>string</td>
+							<td></td>
+							<td>The item code name. Must be a non-empty string.</td>
+						</tr>
+						<tr>
+							<td>image</td>
+							<td>file</td>
+							<td>optional</td>
+							<td>(Optional) Image file for the item. Sent as multipart/form-data.</td>
+						</tr>
+						<tr>
+							<td>isSecure</td>
+							<td>boolean</td>
+							<td>optional</td>
+							<td>(Optional) The isSecure flag. Default is false.</td>
+						</tr>
+						<tr>
+							<td>metadata</td>
+							<td>object</td>
+							<td>optional</td>
+							<td>(Optional) The metadata associated with the item.</td>
+						</tr>
+						<tr>
+							<td>controlManifest</td>
+							<td>object</td>
+							<td>optional</td>
+							<td>(Optional) The control manifest for managing device elements.</td>
+						</tr>
+						<tr>
+							<td>itemPollingConfig</td>
+							<td>object</td>
+							<td>optional</td>
+							<td>(Optional) Configuration for item polling.</td>
+						</tr>
+						<tr>
+							<td>componentCount</td>
+							<td>number</td>
+							<td>optional</td>
+							<td>(Optional) The component count. Must be between 1 and 40. Default is 1.</td>
+						</tr>
+						<tr>
+							<td>tags</td>
+							<td>Array.&lt;object&gt;</td>
+							<td>optional</td>
+							<td>
+								(Optional) The tags. Must be an array of objects with { key: string, value: string }
+								format.
+							</td>
+						</tr>
+						<tr>
+							<td>parameterConfiguration</td>
+							<td>Array.&lt;object&gt;</td>
+							<td>optional</td>
+							<td>
+								(Optional) The parameter configuration for the item.
+
+								<!-- Nested Table -->
+								<table>
+									<thead>
+										<tr>
+											<th>Name</th>
+											<th>Type</th>
+											<th>Attribute</th>
+											<th>Description</th>
+										</tr>
+									</thead>
+									<tbody>
+										<tr>
+											<td>parameterId</td>
+											<td>string</td>
+											<td></td>
+											<td>The parameter ID.</td>
+										</tr>
+										<tr>
+											<td>pins</td>
+											<td>Array.&lt;number&gt;</td>
+											<td>optional</td>
+											<td>(Optional) The pins associated with this parameter.</td>
+										</tr>
+										<tr>
+											<td>type</td>
+											<td>"DEVICE" | "COMPONENT"</td>
+											<td>optional</td>
+											<td>(Optional) The type of configuration.</td>
+										</tr>
+										<tr>
+											<td>componentNumber</td>
+											<td>number</td>
+											<td>optional</td>
+											<td>(Optional) The component number if type is COMPONENT.</td>
+										</tr>
+									</tbody>
+								</table>
+								<!-- Nested Table -->
+							</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+			<div class="overflow-hidden content-section" id="create-many-Items">
+				<h2>2. Create Many Items</h2>
+				<p>
+					This API is used to create multiple Items. It takes the below mentioned API parameters as input and
+					returns the newly created
+					Items and their AWS thing types in the response.<br />
+					<strong>:clusterId</strong> should be replaced with the Id of the Organization.<br /><br />
+					<code
+						class="higlighted break-word">POST /api/cluster/:clusterId/item/create/many → {Array.&lt;PromiseSettledResult&gt;} </code>
+				</p>
+				<br />
+
+				<table>
+					<thead>
+						<tr>
+							<th>Name</th>
+							<th>Type</th>
+							<th>Attribute</th>
+							<th>Description</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>data</td>
+							<td>Array.&lt;object&gt;</td>
+							<td></td>
+							<td>The array of item input objects.</td>
+						</tr>
+						<tr>
+							<td>data[].name</td>
+							<td>string</td>
+							<td></td>
+							<td>The name of the item. Must be a non-empty string.</td>
+						</tr>
+						<tr>
+							<td>data[].vendorId</td>
+							<td>string</td>
+							<td></td>
+							<td>The vendor ID associated with the item.</td>
+						</tr>
+						<tr>
+							<td>data[].itemTypeId</td>
+							<td>string</td>
+							<td></td>
+							<td>The item type ID associated with the item.</td>
+						</tr>
+						<tr>
+							<td>data[].communicationPolicyId</td>
+							<td>string</td>
+							<td></td>
+							<td>The communication policy ID.</td>
+						</tr>
+						<tr>
+							<td>data[].description</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The description of the item.</td>
+						</tr>
+						<tr>
+							<td>data[].itemCode</td>
+							<td>string</td>
+							<td></td>
+							<td>The item code name.</td>
+						</tr>
+						<tr>
+							<td>data[].image</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The image URL (S3 URL).</td>
+						</tr>
+						<tr>
+							<td>data[].isSecure</td>
+							<td>boolean</td>
+							<td>optional</td>
+							<td>(Optional) The isSecure flag. Default is false.</td>
+						</tr>
+						<tr>
+							<td>data[].metadata</td>
+							<td>object</td>
+							<td>optional</td>
+							<td>(Optional) The metadata associated with the item.</td>
+						</tr>
+						<tr>
+							<td>data[].controlManifest</td>
+							<td>object</td>
+							<td>optional</td>
+							<td>(Optional) The control manifest.</td>
+						</tr>
+						<tr>
+							<td>data[].tags</td>
+							<td>Array.&lt;object&gt;</td>
+							<td>optional</td>
+							<td>
+								(Optional) The tags. Must be an array of objects with { key: string, value: string }
+								format.
+							</td>
+						</tr>
+						<tr>
+							<td>data[].componentCount</td>
+							<td>number</td>
+							<td>optional</td>
+							<td>(Optional) The component count. Must be between 1 and 40. Default is 1.</td>
+						</tr>
+						<tr>
+							<td>data[].parameterConfiguration</td>
+							<td>Array.&lt;object&gt;</td>
+							<td>optional</td>
+							<td>
+								(Optional) The parameter configuration for the item.
+
+								<!-- Nested Table -->
+								<table>
+									<thead>
+										<tr>
+											<th>Name</th>
+											<th>Type</th>
+											<th>Attribute</th>
+											<th>Description</th>
+										</tr>
+									</thead>
+									<tbody>
+										<tr>
+											<td>parameterId</td>
+											<td>string</td>
+											<td></td>
+											<td>The parameter ID.</td>
+										</tr>
+										<tr>
+											<td>pins</td>
+											<td>Array.&lt;number&gt;</td>
+											<td>optional</td>
+											<td>(Optional) The pins associated with this parameter.</td>
+										</tr>
+										<tr>
+											<td>type</td>
+											<td>"DEVICE" | "COMPONENT"</td>
+											<td>optional</td>
+											<td>(Optional) The type of configuration.</td>
+										</tr>
+										<tr>
+											<td>componentNumber</td>
+											<td>number</td>
+											<td>optional</td>
+											<td>(Optional) The component number if type is COMPONENT.</td>
+										</tr>
+									</tbody>
+								</table>
+								<!-- Nested Table -->
+							</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+			<div class="overflow-hidden content-section" id="read-Item">
+				<h2>3. Read Item</h2>
+				<p>
+					This API is used to read a Item. It takes the parameter Id as input in the url and returns the
+					requested Item in response.<br />
+					<strong>:clusterId</strong> should be replaced with the Id of the Organization.<br />
+					<strong>:itemId</strong> should be replaced with the Id of the Item.<br /><br />
+					<code class="higlighted break-word">GET /api/cluster/:clusterId/item/read/one/:itemId → {Item} </code>
+				</p>
+				<br />
+			</div>
+			<div class="overflow-hidden content-section" id="read-many-Items">
+				<h2>4. Read Many Items</h2>
+				<p>
+					This API is used to read multiple Items. It takes below parameters as input and return the Items in
+					response.<br />
+					<strong>:clusterId</strong> should be replaced with the Id of the Organization.<br /><br />
+					<code
+						class="higlighted break-word">POST /api/cluster/:clusterId/item/read/many → {Array.&lt;Item&gt;} </code>
+				</p>
+				<br />
+
+				<table>
+					<thead>
+						<tr>
+							<th>Name</th>
+							<th>Type</th>
+							<th>Attribute</th>
+							<th>Description</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>where</td>
+							<td>Object</td>
+							<td></td>
+							<td>The condition object for querying records with item fields.</td>
+						</tr>
+						<tr>
+							<td>orderBy</td>
+							<td>object</td>
+							<td>optional</td>
+							<td>Use orderBy to sort a list of records or a nested list of records by a particular field
+								or set of fields.</td>
+						</tr>
+						<tr>
+							<td>select</td>
+							<td>object</td>
+							<td>optional</td>
+							<td>Use select to return specific fields by assigning true to it.</td>
+						</tr>
+						<tr>
+							<td>skip</td>
+							<td>number</td>
+							<td>optional</td>
+							<td>uses skip to skip a certain number of results.</td>
+						</tr>
+						<tr>
+							<td>take</td>
+							<td>number</td>
+							<td>optional</td>
+							<td>uses take to select a limited range.</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+			<div class="overflow-hidden content-section" id="update-Item">
+				<h2>5. Update Item</h2>
+				<p>
+					This API is used to update a Item and return the updated Item in the response.<br />
+					<strong>:clusterId</strong> should be replaced with the Id of the Organization.<br />
+					<strong>:itemId</strong> should be replaced with the Id of the Item.
+					<br /><br />
+					<code class="higlighted break-word">PATCH /api/cluster/:clusterId/item/update/one/:itemId → {Item} </code>
+				</p>
+				<br />
+
+				<table>
+					<thead>
+						<tr>
+							<th>Name</th>
+							<th>Type</th>
+							<th>Attribute</th>
+							<th>Description</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>name</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The name of the item. Must be a non-empty string.</td>
+						</tr>
+						<tr>
+							<td>communicationPolicyId</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The communication policy ID.</td>
+						</tr>
+						<tr>
+							<td>vendorId</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The vendor ID associated with the item.</td>
+						</tr>
+						<tr>
+							<td>description</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The description of the item.</td>
+						</tr>
+						<tr>
+							<td>itemCode</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The item code name.</td>
+						</tr>
+						<tr>
+							<td>image</td>
+							<td>file | string | null</td>
+							<td>optional</td>
+							<td>(Optional) Image file (multipart/form-data) or "null" to remove image.</td>
+						</tr>
+						<tr>
+							<td>isSecure</td>
+							<td>boolean</td>
+							<td>optional</td>
+							<td>(Optional) The isSecure flag.</td>
+						</tr>
+						<tr>
+							<td>metadata</td>
+							<td>object | null</td>
+							<td>optional</td>
+							<td>(Optional) The metadata. Support { action: "APPEND", data: object } for partial update.</td>
+						</tr>
+						<tr>
+							<td>controlManifest</td>
+							<td>object | null</td>
+							<td>optional</td>
+							<td>(Optional) The control manifest. Support { action: "APPEND" | "REPLACE", data: object } for partial update.</td>
+						</tr>
+						<tr>
+							<td>itemPollingConfig</td>
+							<td>object | null</td>
+							<td>optional</td>
+							<td>(Optional) The item polling config.</td>
+						</tr>
+						<tr>
+							<td>alertManifest</td>
+							<td>Array.&lt;object&gt;</td>
+							<td>optional</td>
+							<td>(Optional) Update alert conditions. Supports { action: "DELETE" | "UPDATE", ids: string[], data: object[] } as first element for specialized operations.</td>
+						</tr>
+						<tr>
+							<td>parameterHealthManifest</td>
+							<td>Array.&lt;object&gt;</td>
+							<td>optional</td>
+							<td>(Optional) Update parameter health conditions. Supports { action: "DELETE", ids: string[] } as first element for specialized operations.</td>
+						</tr>
+						<tr>
+							<td>componentCount</td>
+							<td>number</td>
+							<td>optional</td>
+							<td>(Optional) The component count. Must be between 1 and 40.</td>
+						</tr>
+						<tr>
+							<td>gatewayId</td>
+							<td>string | null</td>
+							<td>optional</td>
+							<td>(Optional) The gateway ID associated with the item or "null" to remove.</td>
+						</tr>
+						<tr>
+							<td>tags</td>
+							<td>Array.&lt;object&gt;</td>
+							<td>optional</td>
+							<td>
+								(Optional) The tags. Must be an array of objects with { key: string, value: string }
+								format.
+							</td>
+						</tr>
+						<tr>
+							<td>parameterConfiguration</td>
+							<td>Array.&lt;object&gt;</td>
+							<td>optional</td>
+							<td>
+								(Optional) The parameter configuration. Must be an array of objects.
+							</td>
+						</tr>
+						<tr>
+							<td>itemConfiguration</td>
+							<td>object</td>
+							<td>optional</td>
+							<td>(Optional) Send { action: "DELETE" } along with communicationPolicyId to remove an item configuration.</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+			<div class="overflow-hidden content-section" id="update-many-Items">
+				<h2>6. Update Many Items</h2>
+				<p>
+					This API is used to update a Items and return the updated Items in the response.<br />
+					<strong>:clusterId</strong> should be replaced with the Id of the Organization.<br /><br />
+					<code
+						class="higlighted break-word">PATCH /api/cluster/:clusterId/item/update/many → {Array.&lt;Item&gt;} </code>
+				</p>
+				<br />
+
+				<table>
+					<thead>
+						<tr>
+							<th>Name</th>
+							<th>Type</th>
+							<th>Attribute</th>
+							<th>Description</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>data</td>
+							<td>Array.&lt;object&gt;</td>
+							<td></td>
+							<td>The array of item input object.</td>
+						</tr>
+						<tr>
+							<td>data[].id</td>
+							<td>string</td>
+							<td></td>
+							<td>The Id of the item. Must be a non-empty string.</td>
+						</tr>
+						<tr>
+							<td>data[].name</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>The name of the item. Must be a non-empty string.</td>
+						</tr>
+						<tr>
+							<td>data[].vendorId</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>The vendor ID associated with the item.</td>
+						</tr>
+						<tr>
+							<td>data[].communicationPolicyId</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>The communication policy ID. Must be a non-empty string.</td>
+						</tr>
+						<tr>
+							<td>data[].description</td>
+							<td>string | undefined</td>
+							<td>optional</td>
+							<td>(Optional) The description of the item. Must be a string.</td>
+						</tr>
+						<tr>
+							<td>data[].itemCode</td>
+							<td>string | undefined</td>
+							<td>optional</td>
+							<td>(Optional) The item code name. Must be a non-empty string.</td>
+						</tr>
+						<tr>
+							<td>data[].image</td>
+							<td>string | undefined</td>
+							<td>optional</td>
+							<td>(Optional) The image URL.</td>
+						</tr>
+						<tr>
+							<td>data[].isSecure</td>
+							<td>boolean | undefined</td>
+							<td>optional</td>
+							<td>(Optional) The isSecure flag. Must be a boolean.</td>
+						</tr>
+						<tr>
+							<td>data[].metadata</td>
+							<td>object | undefined</td>
+							<td>optional</td>
+							<td>(Optional) The metadata. Must be an object.</td>
+						</tr>
+						<tr>
+							<td>data[].controlManifest</td>
+							<td>object | undefined</td>
+							<td>optional</td>
+							<td>(Optional) The control manifest. Must be an object.</td>
+						</tr>
+						<tr>
+							<td>data[].tags</td>
+							<td>Array.&lt;object&gt; | undefined</td>
+							<td>optional</td>
+							<td>
+								(Optional) The tags. Must be an array of objects with { key: string, value: string }
+								format.
+							</td>
+						</tr>
+						<tr>
+							<td>data[].componentCount</td>
+							<td>number | undefined</td>
+							<td>optional</td>
+							<td>(Optional) The component count. Must be a number between 1 and 40.</td>
+						</tr>
+						<tr>
+							<td>data[].parameterConfiguration</td>
+							<td>Array.&lt;object&gt; | undefined</td>
+							<td>optional</td>
+							<td>
+								(Optional) The parameter configuration. Must be an array of objects.
+							</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+			<div class="overflow-hidden content-section" id="delete-Item">
+				<h2>7. Delete Item</h2>
+				<p>
+					This API is used to delete a Item and return the deleted Item in response.<br />
+					<strong>:clusterId</strong> should be replaced with the Id of the Organization.<br />
+					<strong>:itemId</strong> should be replaced with the Id of the Item.<br /><br />
+					<code class="higlighted break-word">DELETE /api/cluster/:clusterId/item/delete/one/:itemId → {Item} </code>
+				</p>
+				<br />
+			</div>
+			<div class="overflow-hidden content-section" id="delete-many-Items">
+				<h2>8. Delete Many Items</h2>
+				<p>
+					This API is used to delete multiple Items and return the deleted Items in response.<br />
+					<strong>:clusterId</strong> should be replaced with the Id of the Organization.<br /><br />
+					<code
+						class="higlighted break-word">DELETE /api/cluster/:clusterId/item/delete/many → {Array.&lt;Item&gt;} </code>
+				</p>
+				<br />
+
+				<table>
+					<thead>
+						<tr>
+							<th>Name</th>
+							<th>Type</th>
+							<th>Description</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>data</td>
+							<td>object</td>
+							<td></td>
+							<td>The data object containing the IDs to delete.</td>
+						</tr>
+						<tr>
+							<td>data.ids</td>
+							<td>Array.&lt;string&gt;</td>
+							<td></td>
+							<td>Array of Item Ids to be deleted.</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+			<div class="overflow-hidden content-section" id="list-Items">
+				<h2>9. List Items</h2>
+				<p>
+					This API is used to list items with pagination, search, and sorting. It uses analytics first and
+					falls back to the database.<br />
+					<strong>:clusterId</strong> should be replaced with the Id of the Organization.<br /><br />
+					<code class="higlighted break-word">GET /api/cluster/:clusterId/item/list → {ListItemsResponse} </code>
+				</p>
+				<br />
+				<table>
+					<thead>
+						<tr>
+							<th>Query Parameter</th>
+							<th>Type</th>
+							<th>Attribute</th>
+							<th>Description</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>page</td>
+							<td>number</td>
+							<td>optional</td>
+							<td>The page number for pagination. Default is 1.</td>
+						</tr>
+						<tr>
+							<td>limit</td>
+							<td>number</td>
+							<td>optional</td>
+							<td>The number of items per page. Default is 20.</td>
+						</tr>
+						<tr>
+							<td>search</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>Search term for filtering items.</td>
+						</tr>
+						<tr>
+							<td>searchKeys</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>Comma-separated fields to search in.</td>
+						</tr>
+						<tr>
+							<td>sortField</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>Field to sort by. Default is createdAt.</td>
+						</tr>
+						<tr>
+							<td>sortOrder</td>
+							<td>"asc" | "desc"</td>
+							<td>optional</td>
+							<td>Sort order. Default is desc.</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+			<div class="overflow-hidden content-section" id="upload-documents-Item">
+				<h2>10. Upload Documents</h2>
+				<p>
+					This API is used to upload multiple documents for an item.<br />
+					<strong>:clusterId</strong> should be replaced with the Id of the Organization.<br />
+					<strong>:itemId</strong> should be replaced with the Id of the Item.<br /><br />
+					<code
+						class="higlighted break-word">POST /api/cluster/:clusterId/item/upload/documents/:itemId → {Array.&lt;Document&gt;} </code>
+				</p>
+				<br />
+				<table>
+					<thead>
+						<tr>
+							<th>Form Data Parameter</th>
+							<th>Type</th>
+							<th>Attribute</th>
+							<th>Description</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>files</td>
+							<td>Array.&lt;file&gt;</td>
+							<td></td>
+							<td>Array of files to upload (max 5).</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+			<div class="overflow-hidden content-section" id="delete-document-Item">
+				<h2>11. Delete Document</h2>
+				<p>
+					This API is used to delete a single document of an item.<br />
+					<strong>:clusterId</strong> should be replaced with the Id of the Organization.<br />
+					<strong>:documentId</strong> should be replaced with the Id of the Document.<br /><br />
+					<code
+						class="higlighted break-word">DELETE /api/cluster/:clusterId/item/document/delete/one/:documentId → {Document} </code>
+				</p>
+				<br />
+			</div>
+			<div class="overflow-hidden content-section" id="errors">
+				<h2>Errors</h2>
+				<p>These above APIs might run into errors sometime, here below are the different errors:</p>
+				<p><strong>Throw - Type:</strong> Error</p>
+			</div>
+			<div class="overflow-hidden content-section" id="type-definition">
+				<h2>Type Definition</h2>
+				<p><strong>ItemAndItemThingGroupResult</strong></p>
+				<p><strong>Type:</strong> Object</p>
+
+				<table>
+					<thead>
+						<tr>
+							<th>Field</th>
+							<th>Type</th>
+							<th>Description</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>item</td>
+							<td>Item</td>
+							<td>The Item object.</td>
+						</tr>
+						<tr>
+							<td>itemThingGroup</td>
+							<td>ThingGroup</td>
+							<td>The AWS IoT ThingGroup response object.</td>
+						</tr>
+						<tr>
+							<td>itemParamConfigurations</td>
+							<td>Array.&lt;ItemConfigParameter&gt;</td>
+							<td>Array of parameter configurations associated with the item.</td>
+						</tr>
+					</tbody>
+				</table>
+
+				<p><strong>ListItemsResponse</strong></p>
+				<p><strong>Type:</strong> Object</p>
+
+				<table>
+					<thead>
+						<tr>
+							<th>Field</th>
+							<th>Type</th>
+							<th>Description</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>items</td>
+							<td>Array.&lt;Item&gt;</td>
+							<td>The array of item objects.</td>
+						</tr>
+						<tr>
+							<td>currentPage</td>
+							<td>number</td>
+							<td>The current page number.</td>
+						</tr>
+						<tr>
+							<td>totalPages</td>
+							<td>number</td>
+							<td>The total number of pages.</td>
+						</tr>
+						<tr>
+							<td>totalCount</td>
+							<td>number</td>
+							<td>The total number of items found.</td>
+						</tr>
+						<tr>
+							<td>useAnalytics</td>
+							<td>boolean</td>
+							<td>Whether analytics were used for this search.</td>
+						</tr>
+					</tbody>
+				</table>
+
+				<table>
+					<thead>
+						<tr>
+							<th>Number</th>
+							<th>Return Type</th>
+							<th>Description</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>1</td>
+							<td>ItemAndItemThingGroupResult</td>
+							<td>Express Response object includes Item and Item Thing Group for sending the server
+								response.</td>
+						</tr>
+						<tr>
+							<td>2</td>
+							<td>Array.&lt;PromiseSettledResult&gt;</td>
+							<td>Express Response array of settled results of multiple Item creations.</td>
+						</tr>
+						<tr>
+							<td>3</td>
+							<td>Item</td>
+							<td>Express Response object includes Item for sending the server response.</td>
+						</tr>
+						<tr>
+							<td>4</td>
+							<td>Array.&lt;Item&gt;</td>
+							<td>Express Response array of objects includes Item for sending the server response.</td>
+						</tr>
+						<tr>
+							<td>5</td>
+							<td>Item</td>
+							<td>Express Response object includes Item for sending the server response.</td>
+						</tr>
+						<tr>
+							<td>6</td>
+							<td>Array.&lt;Item&gt;</td>
+							<td>Express Response array of objects includes Item for sending the server response.</td>
+						</tr>
+						<tr>
+							<td>7</td>
+							<td>Item</td>
+							<td>Express Response object includes Item for sending the server response.</td>
+						</tr>
+						<tr>
+							<td>8</td>
+							<td>Array.&lt;Item&gt;</td>
+							<td>Express Response array of objects includes Item for sending the server response.</td>
+						</tr>
+						<tr>
+							<td>9</td>
+							<td>ListItemsResponse</td>
+							<td>Express Response object for paginated listing of items.</td>
+						</tr>
+						<tr>
+							<td>10</td>
+							<td>Array.&lt;Document&gt;</td>
+							<td>Express Response array of Document objects.</td>
+						</tr>
+						<tr>
+							<td>11</td>
+							<td>Document</td>
+							<td>Express Response Document object.</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+			</div>
+		</div>
+	</div>
+
+	<script src="js/script.js"></script>
+</body>
+
+</html>

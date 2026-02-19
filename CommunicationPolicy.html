@@ -1,0 +1,1797 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+
+<head>
+	<meta charset="utf-8" />
+	<title>Communication Policy - Documentation</title>
+	<meta name="description" content="" />
+	<meta name="author" content="ticlekiwi" />
+
+	<meta http-equiv="cleartype" content="on" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+	<link rel="stylesheet" href="css/hightlightjs-dark.css" />
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.8.0/highlight.min.js"></script>
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link
+		href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;1,300&family=Source+Code+Pro:wght@300&display=swap"
+		rel="stylesheet" />
+	<link rel="stylesheet" href="css/style.css" media="all" />
+	<script>
+		hljs.initHighlightingOnLoad();
+	</script>
+</head>
+
+<body class="one-content-column-version">
+	<div class="left-menu">
+		<div class="content-logo">
+			<div class="logo">
+				<img alt="platform by Emily van den Heever from the Noun Project"
+					title="platform by Emily van den Heever from the Noun Project" src="images/logo.png" height="32" />
+				<span>Communication Policy</span>
+			</div>
+			<button class="burger-menu-icon" id="button-menu-mobile">
+				<svg width="34" height="34" viewBox="0 0 100 100">
+					<path class="line line1"
+						d="M 20,29.000046 H 80.000231 C 80.000231,29.000046 94.498839,28.817352 94.532987,66.711331 94.543142,77.980673 90.966081,81.670246 85.259173,81.668997 79.552261,81.667751 75.000211,74.999942 75.000211,74.999942 L 25.000021,25.000058">
+					</path>
+					<path class="line line2" d="M 20,50 H 80"></path>
+					<path class="line line3"
+						d="M 20,70.999954 H 80.000231 C 80.000231,70.999954 94.498839,71.182648 94.532987,33.288669 94.543142,22.019327 90.966081,18.329754 85.259173,18.331003 79.552261,18.332249 75.000211,25.000058 75.000211,25.000058 L 25.000021,74.999942">
+					</path>
+				</svg>
+			</button>
+		</div>
+		<div class="content-infos"><a class="info" href="index.html" style="font-weight: bold; color: #034c8f">&larr;
+				Home</a></div>
+		<div class="mobile-menu-closer"></div>
+		<div class="content-menu">
+			<div class="content-infos">
+					<div class="info"><b>Version:</b> 1.0.1</div>
+					<div class="info"><b>Last Updated:</b> 9th Jan, 2026</div>
+			</div>
+
+			<nav>
+				<ul>
+					<li class="scroll-to-link active">
+						<a style="font-weight: bold">I. Navigation</a>
+					</li>
+					<li>
+						<a href="./Parameter.html">1. Parameter</a>
+					</li>
+					<li>
+						<a href="./Itemtype.html">2. Item Type</a>
+					</li>
+					<li>
+						<a href="./Item.html">3. Item</a>
+					</li>
+					<li>
+						<a href="./Device.html">4. Device</a>
+					</li>
+				</ul>
+			</nav>
+
+			<ul>
+				<li class="scroll-to-link active" data-target="get-started">
+					<a style="font-weight: bold">II. API</a>
+				</li>
+				<li class="scroll-to-link" data-target="create-CommunicationPolicy">
+					<a>1. Create Communication Policy</a>
+				</li>
+				<li class="scroll-to-link" data-target="create-MessagingPolicy">
+					<a>2. Create Messaging Policy</a>
+				</li>
+				<li class="scroll-to-link" data-target="create-many-CommunicationPolicies">
+					<a>3. Create Many Communication Policies</a>
+				</li>
+				<li class="scroll-to-link" data-target="create-many-MessagingPolicies">
+					<a>4. Create Many Messaging Policies</a>
+				</li>
+				<li class="scroll-to-link" data-target="read-CommunicationPolicy">
+					<a>5. Read Communication Policy</a>
+				</li>
+				<li class="scroll-to-link" data-target="read-MessagingPolicy">
+					<a>6. Read Messaging Policy</a>
+				</li>
+				<li class="scroll-to-link" data-target="read-many-CommunicationPolicies">
+					<a>7. Read Many Communication Policies</a>
+				</li>
+				<li class="scroll-to-link" data-target="update-CommunicationPolicy">
+					<a>8. Update Communication Policy</a>
+				</li>
+				<li class="scroll-to-link" data-target="update-MessagingPolicy">
+					<a>9. Update Messaging Policy</a>
+				</li>
+				<li class="scroll-to-link" data-target="update-many-CommunicationPolicies">
+					<a>10. Update Many Communication Policies</a>
+				</li>
+				<li class="scroll-to-link" data-target="update-many-MessagingPolicies">
+					<a>11. Update Many Messaging Policies</a>
+				</li>
+				<li class="scroll-to-link" data-target="delete-CommunicationPolicy">
+					<a>12. Delete Communication Policy</a>
+				</li>
+				<li class="scroll-to-link" data-target="delete-MessagingPolicy">
+					<a>13. Delete Messaging Policy</a>
+				</li>
+				<li class="scroll-to-link" data-target="delete-many-CommunicationPolicies">
+					<a>14. Delete Many Communication Policies</a>
+				</li>
+				<li class="scroll-to-link" data-target="delete-many-MessagingPolicies">
+					<a>15. Delete Many Messaging Policies</a>
+				</li>
+				<li class="scroll-to-link" data-target="new-version-CommunicationPolicy">
+					<a>16. New Version</a>
+				</li>
+				<li class="scroll-to-link" data-target="errors">
+					<a style="font-weight: bold">III. Errors</a>
+				</li>
+			</ul>
+		</div>
+	</div>
+
+	<div class="content-page">
+		<div class="content">
+			<div class="overflow-hidden content-section" id="get-started">
+				<h1>Communication Policy</h1>
+				<p>
+					<strong>Communication Policies</strong> are rules or guidelines that helps the server to understand
+					how to communicate with a
+					device. They define things like messaging policies, routing rules, and security protocols. For
+					example, a communication policy
+					might specify how can a server turn off/on or change the color or change the brightness of a "Light
+					Bulb".
+				</p>
+				<p>
+					This documents helps you to understand and implement Communication Policy. These APIs are
+					specialized tools that help you to
+					perform certain operations on Communication Policy.
+				</p>
+				<p>
+					With the Help of these APIs you can create, read, update, and delete Communication Policy. The below
+					is the API documentation
+					which contains API url paths, message structure and the description on what the API does. If there
+					is any issue, you can refer
+					to the <strong class="scroll-to-link" data-target="errors">Errors</strong> section to get good
+					insights on the error.
+				</p>
+			</div>
+			<hr />
+			<div class="overflow-hidden content-section" id="create-CommunicationPolicy">
+				<h2>1. Create Communication Policy</h2>
+				<p>
+					This API is used to create a Communication Policy. It takes the below mentioned API parameters as
+					input and returns the newly
+					created Communication Policy and its base messaging policies in response.<br />
+					<strong>:clusterId</strong> should be replaced with the Id of the Organization.<br /><br />
+					<code class="higlighted break-word">POST /api/cluster/:clusterId/communicationPolicy/create/one → {communicationPolicyAndBaseMessagingPoliciesResult}
+						</code>
+				</p>
+				<br />
+
+				<table>
+					<thead>
+						<tr>
+							<th>Name</th>
+							<th>Type</th>
+							<th>Attribute</th>
+							<th>Description</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>name</td>
+							<td>string</td>
+							<td></td>
+							<td>The name of the communication policy. Must be a non-empty string.</td>
+						</tr>
+						<tr>
+							<td>protocol</td>
+							<td>"MQTT" | "HTTP" | "COAP" | "WEBSOCKET" | "ZIGBEE" | "BLEMESH" | "XMPP" | "AMQP"</td>
+							<td></td>
+							<td>The communication protocol.</td>
+						</tr>
+						<tr>
+							<td>groupName</td>
+							<td>string</td>
+							<td></td>
+							<td>The group name for the communication policy. Must be a non-empty string.</td>
+						</tr>
+						<tr>
+							<td>itemTypeId</td>
+							<td>string</td>
+							<td></td>
+							<td>The ID of the associated item type. Must be a non-empty string.</td>
+						</tr>
+						<tr>
+							<td>isFirmwareControlled</td>
+							<td>boolean</td>
+							<td>optional</td>
+							<td>(Optional) Indicates whether firmware is controlled.</td>
+						</tr>
+						<tr>
+							<td>image</td>
+							<td>file</td>
+							<td>optional</td>
+							<td>(Optional) Image file for the communication policy (multipart/form-data).</td>
+						</tr>
+						<tr>
+							<td>messageStructure</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The message structure of communication policy.</td>
+						</tr>
+						<tr>
+							<td>confMessageStructure</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The confirmation message structure.</td>
+						</tr>
+						<tr>
+							<td>defaultConfMessage</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The default confirmation message structure.</td>
+						</tr>
+						<tr>
+							<td>payloadCentricMessageStructure</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) Payload centric message structure.</td>
+						</tr>
+						<tr>
+							<td>payloadCentricConfMessageStructure</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) Payload centric confirmation message structure.</td>
+						</tr>
+						<tr>
+							<td>payloadCentricTopics</td>
+							<td>Array.&lt;string&gt;</td>
+							<td>optional</td>
+							<td>(Optional) Array of payload centric topics.</td>
+						</tr>
+						<tr>
+							<td>centric</td>
+							<td>"DEVICE" | "ITEM"</td>
+							<td>optional</td>
+							<td>(Optional) Centric type.</td>
+						</tr>
+						<tr>
+							<td>messageFormat</td>
+							<td>"JSON" | "BINARY" | "STRING"</td>
+							<td>optional</td>
+							<td>(Optional) Message format.</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+
+			<div class="overflow-hidden content-section" id="create-MessagingPolicy">
+				<h2>2. Create Messaging Policy</h2>
+				<p>
+					This API is used to create a Messaging Policy. It takes the below mentioned API parameters as input
+					and returns the newly
+					created Messaging Policy in response.<br />
+					<strong>:clusterId</strong> should be replaced with the Id of the Organization.<br />
+					<strong>:communicationPolicyId</strong> should be replaced with the Id of the Communication
+					Policy.<br /><br />
+					<code class="higlighted break-word">POST /api/cluster/:clusterId/communicationPolicy/messagingPolicy/:communicationPolicyId/create/one → {MessagingPolicy}
+						</code>
+				</p>
+				<br />
+
+				<table>
+					<thead>
+						<tr>
+							<th>Name</th>
+							<th>Type</th>
+							<th>Attribute</th>
+							<th>Description</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>topic</td>
+							<td>string</td>
+							<td></td>
+							<td>The topic name. Must be a non-empty string.</td>
+						</tr>
+						<tr>
+							<td>isTopicUnique</td>
+							<td>boolean</td>
+							<td>optional</td>
+							<td>(Optional) Indicates if the topic is unique.</td>
+						</tr>
+						<tr>
+							<td>payloadCentricTopic</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) Third party topic for payload centric communication.</td>
+						</tr>
+						<tr>
+							<td>QOS</td>
+							<td>number</td>
+							<td></td>
+							<td>The Quality of Service (QOS) level. Must be an integer in the range 0-3.</td>
+						</tr>
+						<tr>
+							<td>messageType</td>
+							<td>
+								"ON_OFF" | "SET_ADJUST" | "GETDATA" | "TOGGLE" | "CONTROL" | "SENSING" | "SECURITY" | "CONNECTION" |
+								"START_STOP" | "LOCK_UNLOCK" | "ARM_DISARM" | "EMERGENCY" | "PLAYBACK" | "QUERY" | "CALIBRATION" |
+								"DIAGNOSTIC" | "UPDATE" | "STATUS" | "WRITE" | "NOTIFICATION" | "CONFIGURATION" | "AUTHENTICATE" | "GROUPING" |
+								"SCENE" | "GEOFENCING" | "SESSION" | "FIRMWARE"
+							</td>
+							<td></td>
+							<td>The message type.</td>
+						</tr>
+						<tr>
+							<td>policyType</td>
+							<td>"RESET" | "REGISTER" | "BOOT" | "SYNC" | "QUERY" | "EXECUTE" | "BLUETOOTH" | "OTA"</td>
+							<td></td>
+							<td>The policy type.</td>
+						</tr>
+						<tr>
+							<td>parameterIds</td>
+							<td>Array.&lt;string&gt;</td>
+							<td></td>
+							<td>An array of parameter IDs.</td>
+						</tr>
+						<tr>
+							<td>payloadFormat</td>
+							<td>string</td>
+							<td></td>
+							<td>The payload format (JSON string).</td>
+						</tr>
+						<tr>
+							<td>confPayloadFormat</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The confirmation payload format.</td>
+						</tr>
+						<tr>
+							<td>isPreFilled</td>
+							<td>boolean</td>
+							<td>optional</td>
+							<td>(Optional) Indicates if the payload is pre-filled.</td>
+						</tr>
+						<tr>
+							<td>headers</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) Headers for the message.</td>
+						</tr>
+						<tr>
+							<td>stopMessagingPolicy</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) ID of the messaging policy to stop.</td>
+						</tr>
+						<tr>
+							<td>updateMessagingPolicy</td>
+							<td>Array.&lt;string&gt;</td>
+							<td>optional</td>
+							<td>(Optional) Array of messaging policy IDs to update.</td>
+						</tr>
+						<tr>
+							<td>commandType</td>
+							<td>"SUBSCRIBE" | "PUBLISH" | "POST" | "GET"</td>
+							<td>optional</td>
+							<td>(Optional) The command type.</td>
+						</tr>
+						<tr>
+							<td>retain</td>
+							<td>boolean</td>
+							<td>optional</td>
+							<td>(Optional) Indicates whether the message should be retained.</td>
+						</tr>
+						<tr>
+							<td>messageExpiry</td>
+							<td>number</td>
+							<td>optional</td>
+							<td>(Optional) The message expiry in seconds.</td>
+						</tr>
+						<tr>
+							<td>correlationData</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The correlation data.</td>
+						</tr>
+						<tr>
+							<td>pollingInterval</td>
+							<td>number</td>
+							<td>optional</td>
+							<td>(Optional) The polling interval in seconds.</td>
+						</tr>
+						<tr>
+							<td>isLoggedMessage</td>
+							<td>boolean</td>
+							<td>optional</td>
+							<td>(Optional) Indicates if the message should be logged.</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+						<tr>
+							<td>messageType</td>
+							<td>
+								"ON_OFF" | "SET_ADJUST" | "GETDATA" | "TOGGLE" <br />| "CONTROL" | "CONNECTION" |
+								"START_STOP" | "LOCK_UNLOCK"
+								<br />| "ARM_DISARM" | "EMERGENCY" | "PLAYBACK" | "QUERY" <br />| "CALIBRATION" |
+								"DIAGNOSTIC" | "UPDATE" |
+								"STATUS" <br />| "NOTIFICATION" | "CONFIGURATION" | "AUTHENTICATE" | "GROUPING" <br />|
+								"SCENE" | "GEOFENCING" |
+								"SESSION"
+							</td>
+							<td></td>
+							<td>The message type. Must be a non-empty string and one of the valid message types.</td>
+						</tr>
+						<tr>
+							<td>policyType</td>
+							<td>"BOOT" | "SYNC" | "QUERY" | "EXECUTE"</td>
+							<td></td>
+							<td>The policy type. Must be a non-empty string and one of the valid policy types.</td>
+						</tr>
+						<tr>
+							<td>parameterIds</td>
+							<td>Array.&lt;string&gt;</td>
+							<td></td>
+							<td>An array of parameter IDs.</td>
+						</tr>
+						<tr>
+							<td>payloadFormat</td>
+							<td>string</td>
+							<td></td>
+							<td>The payload format. Must be a string.</td>
+						</tr>
+						<tr>
+							<td>confPayloadFormat</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>The confirmation payload format. Must be a string.</td>
+						</tr>
+						<tr>
+							<td>commandType</td>
+							<td>"SUBSCRIBE" | "PUBLISH" | "POST" | "GET"</td>
+							<td>optional</td>
+							<td>(Optional) The command type. Must be a string and one of the valid command types.</td>
+						</tr>
+						<tr>
+							<td>retain</td>
+							<td>boolean</td>
+							<td>optional</td>
+							<td>(Optional) Indicates whether the message should be retained.</td>
+						</tr>
+						<tr>
+							<td>messageExpiry</td>
+							<td>number</td>
+							<td>optional</td>
+							<td>(Optional) The message expiry. Must be an integer.</td>
+						</tr>
+						<tr>
+							<td>correlationData</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The correlation data. Must be a string.</td>
+						</tr>
+						<tr>
+							<td>frequency</td>
+							<td>number</td>
+							<td>optional</td>
+							<td>(Optional) The frequency. Must be an integer.</td>
+						</tr>
+						<tr>
+							<td>isLoggedMessage</td>
+							<td>boolean</td>
+							<td>optional</td>
+							<td>(Optional) The frequency. Must be an integer.</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+
+			<div class="overflow-hidden content-section" id="create-many-CommunicationPolicies">
+				<h2>3. Create Many Communication Policies</h2>
+				<p>
+					This API is used to create multiple Communication Policies. It takes the below mentioned API
+					parameters as input and returns
+					the newly created Communication Policies in the response.<br />
+					<strong>:clusterId</strong> should be replaced with the Id of the Organization.<br /><br />
+					<code class="higlighted break-word">POST /api/cluster/:clusterId/communicationPolicy/create/many → {Array.&lt;PromiseSettledResult&gt;}
+						</code>
+				</p>
+				<br />
+
+				<table>
+					<thead>
+						<tr>
+							<th>Name</th>
+							<th>Type</th>
+							<th>Attribute</th>
+							<th>Description</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>data</td>
+							<td>Array.&lt;object&gt;</td>
+							<td></td>
+							<td>The array of communication policy input objects.</td>
+						</tr>
+						<tr>
+							<td>data[].name</td>
+							<td>string</td>
+							<td></td>
+							<td>The name of the communication policy.</td>
+						</tr>
+						<tr>
+							<td>data[].protocol</td>
+							<td>string</td>
+							<td></td>
+							<td>The communication protocol.</td>
+						</tr>
+						<tr>
+							<td>data[].itemTypeId</td>
+							<td>string</td>
+							<td></td>
+							<td>The ID of the associated item type.</td>
+						</tr>
+						<tr>
+							<td>data[].groupName</td>
+							<td>string</td>
+							<td></td>
+							<td>The group name for the communication policy.</td>
+						</tr>
+						<tr>
+							<td>data[].isFirmwareControlled</td>
+							<td>boolean</td>
+							<td>optional</td>
+							<td>(Optional) Indicates whether firmware is controlled.</td>
+						</tr>
+						<tr>
+							<td>data[].messageStructure</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The message structure of communication policy.</td>
+						</tr>
+						<tr>
+							<td>data[].confMessageStructure</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The confirmation message structure.</td>
+						</tr>
+						<tr>
+							<td>data[].defaultConfMessage</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The default confirmation message structure.</td>
+						</tr>
+						<tr>
+							<td>data[].payloadCentricMessageStructure</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) Payload centric message structure.</td>
+						</tr>
+						<tr>
+							<td>data[].payloadCentricConfMessageStructure</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) Payload centric confirmation message structure.</td>
+						</tr>
+						<tr>
+							<td>data[].payloadCentricTopics</td>
+							<td>Array.&lt;string&gt;</td>
+							<td>optional</td>
+							<td>(Optional) Array of payload centric topics.</td>
+						</tr>
+						<tr>
+							<td>data[].centric</td>
+							<td>"DEVICE" | "ITEM"</td>
+							<td>optional</td>
+							<td>(Optional) Centric type.</td>
+						</tr>
+						<tr>
+							<td>data[].messageFormat</td>
+							<td>"JSON" | "BINARY" | "STRING"</td>
+							<td>optional</td>
+							<td>(Optional) Message format.</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+
+			<div class="overflow-hidden content-section" id="create-many-MessagingPolicies">
+				<h2>4. Create Many Messaging Policies</h2>
+				<p>
+					This API is used to create multiple Messaging Policies. It takes the below mentioned API parameters
+					as input and returns the
+					newly created Messaging Policies in the response.<br />
+					<strong>:clusterId</strong> should be replaced with the Id of the Organization.<br />
+					<strong>:communicationPolicyId</strong> should be replaced with the Id of the Communication
+					Policy.<br /><br />
+					<code class="higlighted break-word">POST /api/cluster/:clusterId/communicationPolicy/messagingPolicy/:communicationPolicyId/create/many → {Array.&lt;MessagingPolicy&gt;}
+						</code>
+				</p>
+				<br />
+
+				<table>
+					<thead>
+						<tr>
+							<th>Name</th>
+							<th>Type</th>
+							<th>Attribute</th>
+							<th>Description</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>data</td>
+							<td>Array.&lt;object&gt;</td>
+							<td></td>
+							<td>The array of messaging policy input objects.</td>
+						</tr>
+						<tr>
+							<td>data[].topic</td>
+							<td>string</td>
+							<td></td>
+							<td>The topic name.</td>
+						</tr>
+						<tr>
+							<td>data[].isTopicUnique</td>
+							<td>boolean</td>
+							<td>optional</td>
+							<td>(Optional) Indicates if the topic is unique.</td>
+						</tr>
+						<tr>
+							<td>data[].payloadCentricTopic</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) Third party topic.</td>
+						</tr>
+						<tr>
+							<td>data[].QOS</td>
+							<td>number</td>
+							<td></td>
+							<td>The Quality of Service (QOS) level.</td>
+						</tr>
+						<tr>
+							<td>data[].messageType</td>
+							<td>string</td>
+							<td></td>
+							<td>The message type.</td>
+						</tr>
+						<tr>
+							<td>data[].policyType</td>
+							<td>string</td>
+							<td></td>
+							<td>The policy type.</td>
+						</tr>
+						<tr>
+							<td>data[].parameterIds</td>
+							<td>Array.&lt;string&gt;</td>
+							<td></td>
+							<td>An array of parameter IDs.</td>
+						</tr>
+						<tr>
+							<td>data[].payloadFormat</td>
+							<td>string</td>
+							<td></td>
+							<td>The payload format (JSON string).</td>
+						</tr>
+						<tr>
+							<td>data[].confPayloadFormat</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The confirmation payload format.</td>
+						</tr>
+						<tr>
+							<td>data[].isPreFilled</td>
+							<td>boolean</td>
+							<td>optional</td>
+							<td>(Optional) Indicates if pre-filled.</td>
+						</tr>
+						<tr>
+							<td>data[].headers</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) Headers.</td>
+						</tr>
+						<tr>
+							<td>data[].stopMessagingPolicy</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) Messaging policy ID to stop.</td>
+						</tr>
+						<tr>
+							<td>data[].updateMessagingPolicy</td>
+							<td>Array.&lt;string&gt;</td>
+							<td>optional</td>
+							<td>(Optional) Messaging policy IDs to update.</td>
+						</tr>
+						<tr>
+							<td>data[].commandType</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The command type.</td>
+						</tr>
+						<tr>
+							<td>data[].retain</td>
+							<td>boolean</td>
+							<td>optional</td>
+							<td>(Optional) Indicates if retained.</td>
+						</tr>
+						<tr>
+							<td>data[].messageExpiry</td>
+							<td>number</td>
+							<td>optional</td>
+							<td>(Optional) Message expiry.</td>
+						</tr>
+						<tr>
+							<td>data[].correlationData</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) Correlation data.</td>
+						</tr>
+						<tr>
+							<td>data[].pollingInterval</td>
+							<td>number</td>
+							<td>optional</td>
+							<td>(Optional) Polling interval.</td>
+						</tr>
+						<tr>
+							<td>data[].isLoggedMessage</td>
+							<td>boolean</td>
+							<td>optional</td>
+							<td>(Optional) If logged.</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+			<div class="overflow-hidden content-section" id="read-CommunicationPolicy">
+				<h2>5. Read Communication Policy</h2>
+				<p>
+					This API is used to read a Communication Policy. It takes the parameter Id as input in the url and
+					returns the requested
+					Communication Policy in response.<br />
+					<strong>:clusterId</strong> should be replaced with the Id of the Organization.<br />
+					<strong>:communicationPolicyId</strong> should be replaced with the Id of the Communication
+					Policy.<br /><br />
+					<code class="higlighted break-word">GET /api/cluster/:clusterId/communicationPolicy/read/one/:communicationPolicyId → {CommunicationPolicy}
+						</code>
+				</p>
+				<br />
+			</div>
+
+			<div class="overflow-hidden content-section" id="read-MessagingPolicy">
+				<h2>6. Read Messaging Policy</h2>
+				<p>
+					This API is used to read a Messaging Policy. It takes the parameter Id as input in the url and
+					returns the requested Messaging
+					Policy in response.<br />
+					<strong>:clusterId</strong> should be replaced with the Id of the Organization.<br />
+					<strong>:communicationPolicyId</strong> should be replaced with the Id of the Communication
+					Policy.<br />
+					<strong>:messagingPolicyId</strong> should be replaced with the Id of the Messaging
+					Policy.<br /><br />
+					<code class="higlighted break-word">GET /api/cluster/:clusterId/communicationPolicy/messagingPolicy/:communicationPolicyId/read/one/:messagingPolicyId → {MessagingPolicy}
+						</code>
+				</p>
+				<br />
+			</div>
+			<div class="overflow-hidden content-section" id="read-many-CommunicationPolicies">
+				<h2>7. Read Many Communication Policies</h2>
+				<p>
+					This API is used to read multiple Communication Policies. It takes below parameters as input and
+					return the CommunicationPolicies in response.<br />
+					<strong>:clusterId</strong> should be replaced with the Id of the Organization.<br /><br />
+					<code
+						class="higlighted break-word">POST /api/cluster/:clusterId/communicationPolicy/read/many → {Array.&lt;CommunicationPolicy&gt;} </code>
+				</p>
+				<br />
+
+				<table>
+					<thead>
+						<tr>
+							<th>Name</th>
+							<th>Type</th>
+							<th>Attribute</th>
+							<th>Description</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>where</td>
+							<td>Object</td>
+							<td></td>
+							<td>The condition object for querying records with communication policy fields.</td>
+						</tr>
+						<tr>
+							<td>orderBy</td>
+							<td>object</td>
+							<td>optional</td>
+							<td>Use orderBy to sort a list of records by a particular field.</td>
+						</tr>
+						<tr>
+							<td>select</td>
+							<td>object</td>
+							<td>optional</td>
+							<td>Use select to return specific fields.</td>
+						</tr>
+						<tr>
+							<td>skip</td>
+							<td>number</td>
+							<td>optional</td>
+							<td>Skip a certain number of results.</td>
+						</tr>
+						<tr>
+							<td>take</td>
+							<td>number</td>
+							<td>optional</td>
+							<td>Select a limited range.</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+			<div class="overflow-hidden content-section" id="update-CommunicationPolicy">
+				<h2>8. Update Communication Policy</h2>
+				<p>
+					This API is used to update a Communication Policy and return the updated Communication Policy in the
+					response.<br />
+					<strong>:clusterId</strong> should be replaced with the Id of the Organization.<br />
+					<strong>:communicationPolicyId</strong> should be replaced with the Id of the Communication
+					Policy.<br /><br />
+					<code class="higlighted break-word">PATCH /api/cluster/:clusterId/communicationPolicy/update/one/:communicationPolicyId → {CommunicationPolicy}
+						</code>
+				</p>
+				<br />
+
+				<table>
+					<thead>
+						<tr>
+							<th>Name</th>
+							<th>Type</th>
+							<th>Attribute</th>
+							<th>Description</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>name</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The name of the communication policy.</td>
+						</tr>
+						<tr>
+							<td>protocol</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The communication protocol.</td>
+						</tr>
+						<tr>
+							<td>groupName</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The group name for the communication policy.</td>
+						</tr>
+						<tr>
+							<td>itemTypeId</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The ID of the associated item type.</td>
+						</tr>
+						<tr>
+							<td>isFirmwareControlled</td>
+							<td>boolean</td>
+							<td>optional</td>
+							<td>(Optional) Indicates whether firmware is controlled.</td>
+						</tr>
+						<tr>
+							<td>version</td>
+							<td>number</td>
+							<td>optional</td>
+							<td>(Optional) The version of the communication policy.</td>
+						</tr>
+						<tr>
+							<td>image</td>
+							<td>file | string | null</td>
+							<td>optional</td>
+							<td>(Optional) Image file (multipart/form-data) or string URL or null to remove.</td>
+						</tr>
+						<tr>
+							<td>messageStructure</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The message structure.</td>
+						</tr>
+						<tr>
+							<td>confMessageStructure</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The confirmation message structure.</td>
+						</tr>
+						<tr>
+							<td>defaultConfMessage</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The default confirmation message structure.</td>
+						</tr>
+						<tr>
+							<td>payloadCentricMessageStructure</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) Payload centric message structure.</td>
+						</tr>
+						<tr>
+							<td>payloadCentricConfMessageStructure</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) Payload centric confirmation message structure.</td>
+						</tr>
+						<tr>
+							<td>payloadCentricTopics</td>
+							<td>Array.&lt;string&gt;</td>
+							<td>optional</td>
+							<td>(Optional) Array of payload centric topics.</td>
+						</tr>
+						<tr>
+							<td>centric</td>
+							<td>"DEVICE" | "ITEM"</td>
+							<td>optional</td>
+							<td>(Optional) Centric type.</td>
+						</tr>
+						<tr>
+							<td>messageFormat</td>
+							<td>"JSON" | "BINARY" | "STRING"</td>
+							<td>optional</td>
+							<td>(Optional) Message format.</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+
+			<div class="overflow-hidden content-section" id="update-MessagingPolicy">
+				<h2>9. Update Messaging Policy</h2>
+				<p>
+					This API is used to update a Messaging Policy and return the updated Messaging Policy in the
+					response.<br />
+					<strong>:clusterId</strong> should be replaced with the Id of the Organization.<br />
+					<strong>:communicationPolicyId</strong> should be replaced with the Id of the Communication
+					Policy.<br />
+					<strong>:messagingPolicyId</strong> should be replaced with the Id of the Messaging
+					Policy.<br /><br />
+					<code class="higlighted break-word">PATCH /api/cluster/:clusterId/communicationPolicy/messagingPolicy/:communicationPolicyId/update/one/:messagingPolicyId → {MessagingPolicy}
+						</code>
+				</p>
+				<br />
+
+				<table>
+					<thead>
+						<tr>
+							<th>Name</th>
+							<th>Type</th>
+							<th>Attribute</th>
+							<th>Description</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>topic</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The topic name.</td>
+						</tr>
+						<tr>
+							<td>isTopicUnique</td>
+							<td>boolean</td>
+							<td>optional</td>
+							<td>(Optional) If topic is unique.</td>
+						</tr>
+						<tr>
+							<td>payloadCentricTopic</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) Third party topic.</td>
+						</tr>
+						<tr>
+							<td>QOS</td>
+							<td>number</td>
+							<td>optional</td>
+							<td>(Optional) Quality of Service.</td>
+						</tr>
+						<tr>
+							<td>messageType</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The message type.</td>
+						</tr>
+						<tr>
+							<td>policyType</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The policy type.</td>
+						</tr>
+						<tr>
+							<td>parameterIds</td>
+							<td>Array.&lt;string&gt;</td>
+							<td>optional</td>
+							<td>(Optional) Array of parameter IDs.</td>
+						</tr>
+						<tr>
+							<td>payloadFormat</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The payload format.</td>
+						</tr>
+						<tr>
+							<td>confPayloadFormat</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The confirmation payload format.</td>
+						</tr>
+						<tr>
+							<td>headers</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) Headers.</td>
+						</tr>
+						<tr>
+							<td>commandType</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The command type.</td>
+						</tr>
+						<tr>
+							<td>retain</td>
+							<td>boolean</td>
+							<td>optional</td>
+							<td>(Optional) If retained.</td>
+						</tr>
+						<tr>
+							<td>messageExpiry</td>
+							<td>number</td>
+							<td>optional</td>
+							<td>(Optional) Message expiry.</td>
+						</tr>
+						<tr>
+							<td>correlationData</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) Correlation data.</td>
+						</tr>
+						<tr>
+							<td>pollingInterval</td>
+							<td>number</td>
+							<td>optional</td>
+							<td>(Optional) Polling interval.</td>
+						</tr>
+						<tr>
+							<td>isLoggedMessage</td>
+							<td>boolean</td>
+							<td>optional</td>
+							<td>(Optional) If logged.</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+						<tr>
+							<td>messageType</td>
+							<td>
+								"ON_OFF" | "SET_ADJUST" | "GETDATA" | "TOGGLE" <br />| "CONTROL" | "CONNECTION" |
+								"START_STOP" | "LOCK_UNLOCK"
+								<br />| "ARM_DISARM" | "EMERGENCY" | "PLAYBACK" | "QUERY" <br />| "CALIBRATION" |
+								"DIAGNOSTIC" | "UPDATE" |
+								"STATUS" <br />| "NOTIFICATION" | "CONFIGURATION" | "AUTHENTICATE" | "GROUPING" <br />|
+								"SCENE" | "GEOFENCING" |
+								"SESSION"
+							</td>
+							<td>optional</td>
+							<td>(Optional) The message type. Must be a non-empty string and one of the valid message
+								types.</td>
+						</tr>
+						<tr>
+							<td>policyType</td>
+							<td>"BOOT" | "SYNC" | "QUERY" | "EXECUTE"</td>
+							<td>optional</td>
+							<td>(Optional) The policy type. Must be a non-empty string and one of the valid policy
+								types.</td>
+						</tr>
+						<tr>
+							<td>parameterIds</td>
+							<td>Array.&lt;string&gt;</td>
+							<td>optional</td>
+							<td>(Optional) An array of parameter IDs.</td>
+						</tr>
+						<tr>
+							<td>payloadFormat</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The payload format. Must be a string.</td>
+						</tr>
+						<tr>
+							<td>confPayloadFormat</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The confirmation payload format. Must be a string.</td>
+						</tr>
+						<tr>
+							<td>commandType</td>
+							<td>"SUBSCRIBE" | "PUBLISH" | "POST" | "GET"</td>
+							<td>optional</td>
+							<td>(Optional) The command type. Must be a string and one of the valid command types.</td>
+						</tr>
+						<tr>
+							<td>retain</td>
+							<td>boolean</td>
+							<td>optional</td>
+							<td>(Optional) Indicates whether the message should be retained.</td>
+						</tr>
+						<tr>
+							<td>messageExpiry</td>
+							<td>number</td>
+							<td>optional</td>
+							<td>(Optional) The message expiry. Must be an integer.</td>
+						</tr>
+						<tr>
+							<td>correlationData</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The correlation data. Must be a string.</td>
+						</tr>
+						<tr>
+							<td>frequency</td>
+							<td>number</td>
+							<td>optional</td>
+							<td>(Optional) The frequency. Must be an integer.</td>
+						</tr>
+						<tr>
+							<td>isLoggedMessage</td>
+							<td>boolean</td>
+							<td>optional</td>
+							<td>(Optional) The frequency. Must be an integer.</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+			<div class="overflow-hidden content-section" id="update-many-CommunicationPolicies">
+				<h2>10. Update Many Communication Policy</h2>
+				<p>
+					This API is used to update multiple Communication Policies and return the updated Communication
+					Policies in
+					the response.<br />
+					<strong>:clusterId</strong> should be replaced with the Id of the Organization.<br /><br />
+					<code
+						class="higlighted break-word">PATCH /api/cluster/:clusterId/communicationPolicy/update/many → {Array.&lt;PromiseSettledResult&gt;} </code>
+				</p>
+				<br />
+
+				<table>
+					<thead>
+						<tr>
+							<th>Name</th>
+							<th>Type</th>
+							<th>Attribute</th>
+							<th>Description</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>data</td>
+							<td>Array.&lt;object&gt;</td>
+							<td></td>
+							<td>The array of communication policy input objects.</td>
+						</tr>
+						<tr>
+							<td>data[].id</td>
+							<td>string</td>
+							<td></td>
+							<td>The Id of the communication policy to update.</td>
+						</tr>
+						<tr>
+							<td>data[].name</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The name of the communication policy.</td>
+						</tr>
+						<tr>
+							<td>data[].protocol</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The communication protocol.</td>
+						</tr>
+						<tr>
+							<td>data[].itemTypeId</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The ID of the associated item type.</td>
+						</tr>
+						<tr>
+							<td>data[].groupName</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The group name for the communication policy.</td>
+						</tr>
+						<tr>
+							<td>data[].version</td>
+							<td>number</td>
+							<td>optional</td>
+							<td>(Optional) The version.</td>
+						</tr>
+						<tr>
+							<td>data[].messageStructure</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The message structure.</td>
+						</tr>
+						<tr>
+							<td>data[].confMessageStructure</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The confirmation message structure.</td>
+						</tr>
+						<tr>
+							<td>data[].defaultConfMessage</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The default confirmation message structure.</td>
+						</tr>
+						<tr>
+							<td>data[].payloadCentricMessageStructure</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) Payload centric message structure.</td>
+						</tr>
+						<tr>
+							<td>data[].payloadCentricConfMessageStructure</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) Payload centric confirmation message structure.</td>
+						</tr>
+						<tr>
+							<td>data[].payloadCentricTopics</td>
+							<td>Array.&lt;string&gt;</td>
+							<td>optional</td>
+							<td>(Optional) Array of payload centric topics.</td>
+						</tr>
+						<tr>
+							<td>data[].centric</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) Centric type.</td>
+						</tr>
+						<tr>
+							<td>data[].messageFormat</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) Message format.</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+
+			<div class="overflow-hidden content-section" id="update-many-MessagingPolicies">
+				<h2>11. Update Many Messaging Policies</h2>
+				<p>
+					This API is used to update multiple Messaging Policies and return the updated Messaging Policies in
+					the
+					response.<br />
+					<strong>:clusterId</strong> should be replaced with the Id of the Organization.<br />
+					<strong>:communicationPolicyId</strong> should be replaced with the Id of the Communication
+					Policy.<br /><br />
+					<code class="higlighted break-word">PATCH /api/cluster/:clusterId/communicationPolicy/messagingPolicy/:communicationPolicyId/update/many → {Array.&lt;PromiseSettledResult&gt;}
+						</code>
+				</p>
+				<br />
+
+				<table>
+					<thead>
+						<tr>
+							<th>Name</th>
+							<th>Type</th>
+							<th>Attribute</th>
+							<th>Description</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>data</td>
+							<td>Array.&lt;object&gt;</td>
+							<td></td>
+							<td>The array of messaging policy input objects.</td>
+						</tr>
+						<tr>
+							<td>data[].id</td>
+							<td>string</td>
+							<td></td>
+							<td>The Id of messaging policy to be updated.</td>
+						</tr>
+						<tr>
+							<td>data[].topic</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The topic name.</td>
+						</tr>
+						<tr>
+							<td>data[].isTopicUnique</td>
+							<td>boolean</td>
+							<td>optional</td>
+							<td>(Optional) If topic is unique.</td>
+						</tr>
+						<tr>
+							<td>data[].payloadCentricTopic</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) Third party topic.</td>
+						</tr>
+						<tr>
+							<td>data[].QOS</td>
+							<td>number</td>
+							<td>optional</td>
+							<td>(Optional) Quality of Service.</td>
+						</tr>
+						<tr>
+							<td>data[].messageType</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The message type.</td>
+						</tr>
+						<tr>
+							<td>data[].policyType</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The policy type.</td>
+						</tr>
+						<tr>
+							<td>data[].parameterIds</td>
+							<td>Array.&lt;string&gt;</td>
+							<td>optional</td>
+							<td>(Optional) Array of parameter IDs.</td>
+						</tr>
+						<tr>
+							<td>data[].payloadFormat</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The payload format.</td>
+						</tr>
+						<tr>
+							<td>data[].confPayloadFormat</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The confirmation payload format.</td>
+						</tr>
+						<tr>
+							<td>data[].headers</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) Headers.</td>
+						</tr>
+						<tr>
+							<td>data[].commandType</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) The command type.</td>
+						</tr>
+						<tr>
+							<td>data[].retain</td>
+							<td>boolean</td>
+							<td>optional</td>
+							<td>(Optional) If retained.</td>
+						</tr>
+						<tr>
+							<td>data[].messageExpiry</td>
+							<td>number</td>
+							<td>optional</td>
+							<td>(Optional) Message expiry.</td>
+						</tr>
+						<tr>
+							<td>data[].correlationData</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Optional) Correlation data.</td>
+						</tr>
+						<tr>
+							<td>data[].pollingInterval</td>
+							<td>number</td>
+							<td>optional</td>
+							<td>(Optional) Polling interval.</td>
+						</tr>
+						<tr>
+							<td>data[].isLoggedMessage</td>
+							<td>boolean</td>
+							<td>optional</td>
+							<td>(Optional) If logged.</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+
+			<div class="overflow-hidden content-section" id="delete-CommunicationPolicy">
+				<h2>12. Delete Communication Policy</h2>
+				<p>
+					This API is used to delete a Communication Policy and return the deleted Communication Policy in
+					response.<br />
+					<strong>:clusterId</strong> should be replaced with the Id of the Organization.<br />
+					<strong>:communicationPolicyId</strong> should be replaced with the Id of the Communication
+					Policy.<br /><br />
+					<code class="higlighted break-word">DELETE /api/cluster/:clusterId/communicationPolicy/delete/one/:communicationPolicyId → {CommunicationPolicy}
+						</code>
+				</p>
+				<br />
+			</div>
+
+			<div class="overflow-hidden content-section" id="delete-MessagingPolicy">
+				<h2>13. Delete Messaging Policy</h2>
+				<p>
+					This API is used to delete a Messaging Policy and return the deleted Messaging Policy in
+					response.<br />
+					<strong>:clusterId</strong> should be replaced with the Id of the Organization.<br />
+					<strong>:communicationPolicyId</strong> should be replaced with the Id of the Communication
+					Policy.<br />
+					<strong>:messagingPolicyId</strong> should be replaced with the Id of the Messaging
+					Policy.<br /><br />
+					<code class="higlighted break-word">DELETE /api/cluster/:clusterId/communicationPolicy/messagingPolicy/:communicationPolicyId/delete/one/:messagingPolicyId → {MessagingPolicy}
+						</code>
+				</p>
+				<br />
+			</div>
+
+			<div class="overflow-hidden content-section" id="delete-many-CommunicationPolicies">
+				<h2>14. Delete Many Communication Policy</h2>
+				<p>
+					This API is used to delete multiple Communication Policies and return the deleted Communication
+					Policies in response.<br />
+					<strong>:clusterId</strong> should be replaced with the Id of the Organization.<br /><br />
+					<code
+						class="higlighted break-word">DELETE /api/cluster/:clusterId/communicationPolicy/delete/many → {Array.&lt;CommunicationPolicy&gt;} </code>
+				</p>
+
+				<br />
+
+				<table>
+					<thead>
+						<tr>
+							<th>Name</th>
+							<th>Type</th>
+							<th>Description</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>data</td>
+							<td>object</td>
+							<td>The data object containing IDs to delete</td>
+						</tr>
+						<tr>
+							<td>data.ids</td>
+							<td>Array.&lt;string&gt;</td>
+							<td>Array of Communication Policy Ids to be deleted.</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+
+			<div class="overflow-hidden content-section" id="delete-many-MessagingPolicies">
+				<h2>15. Delete Many Messaging Policies</h2>
+				<p>
+					This API is used to delete multiple Messaging Policies and return the deleted Messaging Policies in
+					response.<br />
+					<strong>:clusterId</strong> should be replaced with the Id of the Organization.<br />
+					<strong>:communicationPolicyId</strong> should be replaced with the Id of the Communication
+					Policy.<br /><br />
+					<code class="higlighted break-word">DELETE /api/cluster/:clusterId/communicationPolicy/messagingPolicy/:communicationPolicyId/delete/many → {Array.&lt;MessagingPolicy&gt;}
+						</code>
+				</p>
+
+				<br />
+
+				<table>
+					<thead>
+						<tr>
+							<th>Name</th>
+							<th>Type</th>
+							<th>Description</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>data</td>
+							<td>object</td>
+							<td>The data object containing IDs to delete</td>
+						</tr>
+						<tr>
+							<td>data.ids</td>
+							<td>Array.&lt;string&gt;</td>
+							<td>Array of Messaging Policy Ids to be deleted.</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+
+			<div class="overflow-hidden content-section" id="new-version-CommunicationPolicy">
+				<h2>16. New Version</h2>
+				<p>
+					This API is used to create a new version of a Communication Policy.<br />
+					<strong>:clusterId</strong> should be replaced with the Id of the Organization.<br />
+					<strong>:communicationPolicyId</strong> should be replaced with the Id of the Communication
+					Policy.<br /><br />
+					<code
+						class="higlighted break-word">POST /api/cluster/:clusterId/communicationPolicy/update/version/one/:communicationPolicyId → {CommunicationPolicy} </code>
+				</p>
+				<br />
+				<table>
+					<thead>
+						<tr>
+							<th>Name</th>
+							<th>Type</th>
+							<th>Attribute</th>
+							<th>Description</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>items</td>
+							<td>Array.&lt;string&gt;</td>
+							<td></td>
+							<td>Array of item IDs to associate with the new version.</td>
+						</tr>
+						<tr>
+							<td>messagingPolicies</td>
+							<td>Array.&lt;string&gt;</td>
+							<td></td>
+							<td>Array of messaging policy IDs to include in the new version.</td>
+						</tr>
+						<tr>
+							<td>updateType</td>
+							<td>"MAJOR" | "MINOR" | "PATCH"</td>
+							<td></td>
+							<td>The type of version update.</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+
+			<div class="overflow-hidden content-section" id="list-CommunicationPolicies">
+				<h2>17. List Communication Policies</h2>
+				<p>
+					This API is used to list Communication Policies with pagination and search support. It uses analytics
+					for faster searching if available, otherwise falls back to database queries.<br />
+					<strong>:clusterId</strong> should be replaced with the Id of the Organization.<br /><br />
+					<code class="higlighted break-word">GET /api/cluster/:clusterId/communicationPolicy/list → {ListCommunicationPoliciesResponse}</code>
+				</p>
+				<br />
+				<table>
+					<thead>
+						<tr>
+							<th>Name</th>
+							<th>Type</th>
+							<th>Attribute</th>
+							<th>Description</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>page</td>
+							<td>number</td>
+							<td>optional</td>
+							<td>(Query) Page number for pagination (default: 1).</td>
+						</tr>
+						<tr>
+							<td>limit</td>
+							<td>number</td>
+							<td>optional</td>
+							<td>(Query) Number of records per page (default: 20).</td>
+						</tr>
+						<tr>
+							<td>search</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Query) Search term.</td>
+						</tr>
+						<tr>
+							<td>searchKeys</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Query) Comma-separated fields to search in (e.g., "name,groupName").</td>
+						</tr>
+						<tr>
+							<td>sortField</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Query) Field to sort by (default: "createdAt").</td>
+						</tr>
+						<tr>
+							<td>sortOrder</td>
+							<td>"asc" | "desc"</td>
+							<td>optional</td>
+							<td>(Query) Sort order (default: "desc").</td>
+						</tr>
+						<tr>
+							<td>query</td>
+							<td>string</td>
+							<td>optional</td>
+							<td>(Query) URL-encoded JSON string for advanced filtering.</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+
+			<div class="overflow-hidden content-section" id="errors">
+				<h2>Errors</h2>
+				<p>These above APIs might run into errors sometime, here below are the different errors:</p>
+				<p><strong>Throw - Type:</strong> Error</p>
+			</div>
+
+			<div class="overflow-hidden content-section" id="type-definitions">
+				<h2>Type Definition</h2>
+				<p><strong>communicationPolicyAndBaseMessagingPoliciesResult</strong></p>
+				<p><strong>Type:</strong> Object</p>
+
+				<table>
+					<thead>
+						<tr>
+							<th>Field</th>
+							<th>Type</th>
+							<th>Description</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>communicationPolicy</td>
+							<td>CommunicationPolicy</td>
+							<td>The Communication Policy object.</td>
+						</tr>
+						<tr>
+							<td>baseMessagingPolicies</td>
+							<td>Array.&lt;MessagingPolicy&gt;</td>
+							<td>The associated messaging policies.</td>
+						</tr>
+					</tbody>
+				</table>
+
+				<p><strong>ListCommunicationPoliciesResponse</strong></p>
+				<p><strong>Type:</strong> Object</p>
+
+				<table>
+					<thead>
+						<tr>
+							<th>Field</th>
+							<th>Type</th>
+							<th>Description</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>communicationPolicies</td>
+							<td>Array.&lt;CommunicationPolicy&gt;</td>
+							<td>Array of Communication Policy objects.</td>
+						</tr>
+						<tr>
+							<td>currentPage</td>
+							<td>number</td>
+							<td>The current page number.</td>
+						</tr>
+						<tr>
+							<td>totalPages</td>
+							<td>number</td>
+							<td>The total number of pages.</td>
+						</tr>
+						<tr>
+							<td>totalCount</td>
+							<td>number</td>
+							<td>The total number of records.</td>
+						</tr>
+						<tr>
+							<td>useAnalytics</td>
+							<td>boolean</td>
+							<td>Whether analytics was used for this request.</td>
+						</tr>
+					</tbody>
+				</table>
+
+				<p><strong>API Summary Table</strong></p>
+				<table>
+					<thead>
+						<tr>
+							<th>Number</th>
+							<th>Return Type</th>
+							<th>Description</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>1</td>
+							<td>communicationPolicyAndBaseMessagingPoliciesResult</td>
+							<td>Communication policy and its base messaging policies.</td>
+						</tr>
+						<tr>
+							<td>2</td>
+							<td>MessagingPolicy</td>
+							<td>The newly created messaging policy.</td>
+						</tr>
+						<tr>
+							<td>3</td>
+							<td>Array.&lt;PromiseSettledResult&gt;</td>
+							<td>Results of multiple communication policy creations.</td>
+						</tr>
+						<tr>
+							<td>4</td>
+							<td>Array.&lt;MessagingPolicy&gt;</td>
+							<td>The newly created messaging policies.</td>
+						</tr>
+						<tr>
+							<td>5</td>
+							<td>CommunicationPolicy</td>
+							<td>The requested communication policy.</td>
+						</tr>
+						<tr>
+							<td>6</td>
+							<td>MessagingPolicy</td>
+							<td>The requested messaging policy.</td>
+						</tr>
+						<tr>
+							<td>7</td>
+							<td>Array.&lt;CommunicationPolicy&gt;</td>
+							<td>List of communication policies.</td>
+						</tr>
+						<tr>
+							<td>8</td>
+							<td>CommunicationPolicy</td>
+							<td>The updated communication policy.</td>
+						</tr>
+						<tr>
+							<td>9</td>
+							<td>MessagingPolicy</td>
+							<td>The updated messaging policy.</td>
+						</tr>
+						<tr>
+							<td>10</td>
+							<td>Array.&lt;PromiseSettledResult&gt;</td>
+							<td>Results of multiple communication policy updates.</td>
+						</tr>
+						<tr>
+							<td>11</td>
+							<td>Array.&lt;PromiseSettledResult&gt;</td>
+							<td>Results of multiple messaging policy updates.</td>
+						</tr>
+						<tr>
+							<td>12</td>
+							<td>CommunicationPolicy</td>
+							<td>The deleted communication policy.</td>
+						</tr>
+						<tr>
+							<td>13</td>
+							<td>MessagingPolicy</td>
+							<td>The deleted messaging policy.</td>
+						</tr>
+						<tr>
+							<td>14</td>
+							<td>Array.&lt;CommunicationPolicy&gt;</td>
+							<td>The deleted communication policies.</td>
+						</tr>
+						<tr>
+							<td>15</td>
+							<td>Array.&lt;MessagingPolicy&gt;</td>
+							<td>The deleted messaging policies.</td>
+						</tr>
+						<tr>
+							<td>16</td>
+							<td>CommunicationPolicy</td>
+							<td>The newly created version of communication policy.</td>
+						</tr>
+						<tr>
+							<td>17</td>
+							<td>ListCommunicationPoliciesResponse</td>
+							<td>Paginated list of communication policies.</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+		</div>
+	</div>
+
+	<script src="js/script.js"></script>
+</body>
+
+</html>
